@@ -1,4 +1,4 @@
-##Installing Percona Server for MySQL from Percona yum repository
+## Installing Percona Server for MySQL from Percona yum repository
 1. Install the Percona repository
 ```
 $ sudo yum install https://repo.percona.com/yum/percona-release-latest.noarch.rpm
@@ -11,7 +11,7 @@ $ sudo percona-release setup ps-80
 ```
  $ sudo yum install percona-server-server
 ```
-##Running Percona Server for MySQL
+## Running Percona Server for MySQL
 1. Starting the service
 ```
 $ sudo service mysql start
@@ -28,7 +28,7 @@ $ sudo service mysql stop
 ```
 $ sudo service mysql restart
 ```
-##Uninstalling Percona Server for MySQL
+## Uninstalling Percona Server for MySQL
 1. Stop the Percona Server for MySQL service: 
 `service mysql stop`
 2. Remove the packages:
@@ -40,7 +40,7 @@ $ sudo yum remove percona-server*
 rm -rf /var/lib/mysql
 rm -f /etc/my.cnf
 ```
-##Status Variables
+## Status Variables
 ```
 SHOW ENGINE INNODB STATUS
 ```
